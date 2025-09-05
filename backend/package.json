@@ -1,0 +1,29 @@
+{
+  "name": "esg-platform-backend",
+  "version": "1.0.0",
+  "description": "Backend for an ESG platform using Express, Prisma, and SQLite.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node -r dotenv/config server.js",
+    "dev": "nodemon -r dotenv/config server.js",
+    "migrate": "npx prisma migrate dev"
+  },
+  "prisma": {
+    "schema": "src/database/schema.prisma"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^5.14.0",
+    "axios": "^1.7.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^4.19.2",
+    "prisma": "^5.14.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
